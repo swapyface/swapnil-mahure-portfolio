@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swapnil Mahure â AI Engineer & Architect</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #070a10;
+    --surface: #0d1220;
+    --surface2: #111827;
+    --border: #1e2d45;
+    --accent: #00d4ff;
+    --accent2: #7c3aed;
+    --accent3: #10b981;
+    --text: #e2e8f0;
+    --muted: #64748b;
+    --highlight: #f0f9ff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* Grid noise texture */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(0, 212, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 212, 255, 0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(7, 10, 16, 0.85);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.2rem; color: var(--accent); letter-spacing: -0.5px; }
+  .nav-links { display: flex; gap: 32px; list-style: none; }
+  .nav-links a { color: var(--muted); text-decoration: none; font-family: 'DM Mono', monospace; font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--accent); }
+
+  .hero { min-height: 100vh; display: flex; align-items: center; padding: 120px 5% 80px; position: relative; z-index: 1; }
+  .hero-glow { position: absolute; top: 20%; left: -10%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(0, 212, 255, 0.08) 0%, transparent 70%); pointer-events: none; }
+  .hero-glow2 { position: absolute; top: 40%; right: -5%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(124, 58, 237, 0.08) 0%, transparent 70%); pointer-events: none; }
+  .hero-inner { max-width: 1100px; margin: 0 auto; width: 100%; }
+
+  .hero-tag { display: inline-flex; align-items: center; gap: 8px; background: rgba(0, 212, 255, 0.08); border: 1px solid rgba(0, 212, 255, 0.2); border-radius: 20px; padding: 6px 16px; font-family: 'DM Mono', monospace; font-size: 0.75rem; color: var(--accent); margin-bottom: 32px; animation: fadeUp 0.6s ease both; }
+  .hero-tag::before { content: ''; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; animation: pulse 2s infinite; }
+  @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(0.8); } }
+
+  .hero h1 { font-family: 'Syne', sans-serif; font-weight: 800; font-size: clamp(3.5rem, 7vw, 6rem); line-height: 1; letter-spacing: -2px; margin-bottom: 8px; animation: fadeUp 0.6s 0.1s ease both; }
+  .hero h1 span { display: block; background: linear-gradient(135deg, var(--accent) 0%, #a78bfa 50%, var(--accent3) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+  .hero-sub { font-family: 'Syne', sans-serif; font-size: clamp(1rem, 2vw, 1.3rem); color: var(--muted); margin-bottom: 40px; font-weight: 400; animation: fadeUp 0.6s 0.2s ease both; }
+  .hero-desc { max-width: 620px; color: #94a3b8; line-height: 1.8; margin-bottom: 48px; animation: fadeUp 0.6s 0.3s ease both; font-size: 1.05rem; }
+  .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; animation: fadeUp 0.6s 0.4s ease both; }
+  .btn-primary { background: var(--accent); color: var(--bg); padding: 14px 32px; border-radius: 6px; font-weight: 600; text-decoration: none; font-size: 0.95rem; transition: all 0.2s; }
+  .btn-primary:hover { background: #33dcff; transform: translateY(-2px); }
+  .btn-secondary { background: transparent; color: var(--text); padding: 14px 32px; border-radius: 6px; font-weight: 500; text-decoration: none; font-size: 0.95rem; border: 1px solid var(--border); transition: all 0.2s; }
+  .hero-stats { margin-top: 72px; display: flex; gap: 48px; flex-wrap: wrap; animation: fadeUp 0.6s 0.5s ease both; padding-top: 48px; border-top: 1px solid var(--border); }
+  .stat-num { font-family: 'Syne', sans-serif; font-size: 2.2rem; font-weight: 800; color: var(--accent); line-height: 1; }
+  .stat-label { font-size: 0.8rem; color: var(--muted); margin-top: 4px; font-family: 'DM Mono', monospace; text-transform: uppercase; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+
+  section { padding: 100px 5%; position: relative; z-index: 1; }
+  .section-label { font-family: 'DM Mono', monospace; font-size: 0.72rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.15em; margin-bottom: 12px; display: flex; align-items: center; gap: 10px; }
+  .section-label::after { content: ''; height: 1px; width: 40px; background: var(--accent); opacity: 0.4; }
+  .section-title { font-family: 'Syne', sans-serif; font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 800; letter-spacing: -1px; margin-bottom: 60px; line-height: 1.1; }
+  .max-w { max-width: 1100px; margin: 0 auto; }
+
+  #skills { background: var(--surface); }
+  .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+  .skill-card { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 28px; transition: all 0.3s; position: relative; overflow: hidden; }
+  .skill-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--accent), var(--accent2)); opacity: 0; transition: opacity 0.3s; }
+  .skill-card:hover { border-color: rgba(0, 212, 255, 0.3); transform: translateY(-3px); }
+  .skill-card:hover::before { opacity: 1; }
+  .skill-category { font-family: 'DM Mono', monospace; font-size: 0.7rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 12px; }
+  .skill-title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.05rem; margin-bottom: 14px; color: var(--highlight); }
+  .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { background: rgba(255,255,255,0.05); border: 1px solid var(--border); border-radius: 4px; padding: 3px 10px; font-size: 0.75rem; color: #94a3b8; font-family: 'DM Mono', monospace; }
+
+  .timeline { position: relative; padding-left: 32px; }
+  .timeline::before { content: ''; position: absolute; left: 0; top: 8px; bottom: 0; width: 1px; background: linear-gradient(to bottom, var(--accent), var(--accent2), transparent); }
+  .exp-item { position: relative; margin-bottom: 52px; }
+  .exp-item::before { content: ''; position: absolute; left: -36px; top: 8px; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
+  .exp-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
+  .exp-role { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.2rem; color: var(--highlight); }
+  .exp-date { font-family: 'DM Mono', monospace; font-size: 0.75rem; color: var(--muted); background: var(--surface); border: 1px solid var(--border); padding: 4px 12px; border-radius: 20px; }
+  .exp-company { font-size: 0.9rem; color: var(--accent3); margin-bottom: 16px; font-weight: 500; }
+  .exp-bullets { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .exp-bullets li { display: flex; gap: 12px; color: #94a3b8; font-size: 0.93rem; line-height: 1.7; }
+  .exp-bullets li::before { content: '\Û8¶¨'; color: var(--accent); flex-shrink: 0; }
+  .exp-bullets strong { color: var(--text); }
+
+  #publications { background: var(--surface); }
+  .pub-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+  .pub-card { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 28px; transition: all 0.3s; text-decoration: none; display: block; }
+  .pub-card:hover { border-color: rgba(124, 58, 237, 0.4); transform: translateY(-4px); }
+  .pub-icon { font-size: 1.5rem; margin-bottom: 16px; }
+  .pub-title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.05rem; color: var(--highlight); margin-bottom: 10px; }
+  .pub-desc { font-size: 0.88rem; color: #64748b; line-height: 1.6; margin-bottom: 18px; }
+  .pub-link { font-family: 'DM Mono', monospace; font-size: 0.73rem; color: var(--accent2); text-transform: uppercase; display: flex; align-items: center; gap: 6px; }
+  .pub-link::after { content: 'â'; transition: transform 0.2s; }
+
+  #contact { text-align: center; }
+  .contact-wrapper { max-width: 600px; margin: 0 auto; }
+  .contact-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 52px 40px; position: relative; overflow: hidden; margin-top: 20px; }
+  .contact-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 16px; margin-top: 36px; }
+  .contact-link { display: flex; align-items: center; gap: 10px; padding: 12px 24px; border: 1px solid var(--border); border-radius: 8px; text-decoration: none; color: var(--text); font-size: 0.9rem; transition: all 0.2s;
+    background: var(--bg); }
+  .contact-link:hover { border-color: var(--accent); color: var(--accent); }
+  footer { text-align: center; padding: 32px 5%; border-top: 1px solid var(--border); font-family: 'DM Mono', monospace; font-size: 0.75rem; color: var(--muted); }
+  .reveal { opacity: 0; transform: translateY(30px); transition: all 0.7s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  @media (max-width: 768px) { .nav-links { display: none; } .hero { padding: 100px 5% 60px; } }
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-logo">SM_</div>
+  <ul class="nav-links">
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#publications">Research</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-inner">
+    <div class="hero-tag">Available for Senior / Lead AI Engineer roles</div>
+    <h1>Swapnil<span>Mahure</span></h1>
+    <p class="hero-sub">Lead AI Engineer &nbsp;&centerdot;&nbsp; AI Architect &nbsp;&centerdot;&nbsp; 12+ Years Experience</p>
+    <p class="hero-desc">Senior AI Engineer and Architect specializing in enterprise-grade Generative AI systems, Agentic AI workflows, and large-scale MLOps. Deep expertise in LLM fine-tuning, RAG, and multi-agent orchestration - bridging research and production-grade AI architecture in regulated financial environments.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">Get in Touch</a>
+      <a href="#experience" class="btn-secondary">View Experience</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item"><div class="stat-num">12+</div><div class="stat-label">Years Experience</div></div>
+      <div class="stat-item"><div class="stat-num">5+</div><div class="stat-label">Companies</div></div>
+      <div class="stat-item"><div class="stat-num">3</div><div class="stat-label">Publications</div></div>
+      <div class="stat-item"><div class="stat-num">&infin; </div><div class="stat-label">LLM Tokens Wrangled</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="max-w">
+    <div class="section-label">Technical Stack</div>
+    <h2 class="section-title">Core Competencies</h2>
+    <div class="skills-grid">
+      <div class="skill-card reveal"><div class="skill-category">01 / AI</div><div class="skill-title">Generative AI &amp; LLMs</div><div class="skill-tags"><span class="tag">GPT-4o</span><span class="tag">Claude</span><span class="tag">Llama 3</span><span class="tag">Mistral</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">Prompt Engineering</span><span class="tag">PEFT</span><span class="tag">LoRA</span><span class="tag">QLoRA</span><span class="tag">Fine-Tuning</span><span class="tag">RLHF</span></div></div>
+      <div class="skill-card reveal"><div class="skill-category">02 / Retrieval</div><div class="skill-title">RAG &amp; Information Retrieval</div><div class="skill-tags"><span class="tag">RAG</span><span class="tag">Pinecone</span><span class="tag">MongoDB Atlas</span><span class="tag">Hybrid Search</span><span class="tag">BM25</span><span class="tag">Reranking</span><span class="tag">Semantic Search</span><span class="tag">Knowledge Graphs</span><span class="tag">Embeddings</span></div></div>
+      <div class="skill-card reveal"><div class="skill-category">03 / Evaluation</div><div class="skill-title">AI Evaluation &amp; Safety</div><div class="skill-tags"><span class="tag">Ragas</span><span class="tag">TruLens</span><span class="tag">Hallucination Mitigation</span><span class="tag">Model-as-a-Judge</span><span class="tag">ROUGE</span><span class="tag">BLEU</span><span class="tag">Faithfulness</span><span class="tag">A/B Testing</span></div></div>
+      <div class="skill-card reveal"><div class="skill-category">04 / ML</div><div class="skill-title">ML Frameworks</div><div class="skill-tags"><span class="tag">PyTorch</span><span class="tag">TensorFlow</span><span class="tag">Hugging Face</span><span class="tag">BERT</span><span class="tag">RoBERTa</span><span class="tag">NER</span><span class="tag">scikit-learn</span><span class="tag">XGBoost</span></div></div>
+      <div class="skill-card reveal"><div class="skill-category">05 / Cloud</div><div class="skill-title">Cloud &amp; MLOps</div><div class="skill-tags"><span class="tag">Azure AI Studio</span><span class="tag">AWS SageMaker</span><span class="tag">AWS Bedrock</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">FastAPI</span><span class="tag">CI/CD </span><span class="tag">REST APIs</span></div></div>
+      <div class="skill-card reveal"><div class="skill-category">06 / Data</div><div class="skill-title">Data Engineering</div><div class="skill-tags"><span class="tag">Apache Spark</span><span class="tag">Scala</span><span class="tag">SQL</span><span class="tag">Kafka</span><span class="tag">ETL Pipelines</span><span class="tag">Real-Time Processing</span><span class="tag">Python</span><span class="tag">JavaScript</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="max-w">
+    <div class="section-label">Career</div>
+    <h2 class="section-title">Professional Experience</h2>
+    <div class="timeline">
+      <div class="exp-item reveal"><div class="exp-header"><div class="exp-role">Lead AI Engineer</div><div class="exp-date">Aug 2024 - Present</div></div><div class="exp-company">Bank of America (via Dexian) &middot; New York, NY</div><ul class="exp-bullets"><li>Architected a production <strong>multi-agent AI system</strong> using LangGraph & MCP servers as an autonomous Research Assistant for FICC traders.</li><li>Engineered a <strong>hallucination mitigation</strong> and fact-verification layer for regulated financial workflows.</li><li>Built <strong>Model-as-a-Judge</strong> evaluation framework (Ragas + TruLens) benchmarking Faithfulness and Context Relevance.</li><li>Orchestrated secure deployment on <strong>Kubernetes</strong>, adhering to banking security standards.</li><li>Developed ML models for <strong>anomaly detection</strong> in credit bond data.</li></ul></div>
+      <div class="exp-item reveal"><div class="exp-header"><div class="exp-role">Senior Machine Learning Engineer</div><div class="exp-date">Feb 2023 - Jun 2024</div></div><div class="exp-company">Cira Tek &middot; Jersey City, NJ</div><ul class="exp-bullets"><li>Architected end-to-end <strong>RAG systems</strong> integrating Pinecone & MongoDB with financial datasets.</li><li>Developed <strong>FastAPI services</strong> for LLM evaluation and document ingestion.</li><li>Built NLP pipeline reducing manual tagging by <strong>30%</strong>.</li><li>Deployed ML models on <strong>AWS</strong> (EC2, Lambda, SageMaker).</li></ul></div>
+      <div class="exp-item reveal"><div class="exp-header"><div class="exp-role">Product Data Scientist</div><div class="exp-date">Dec 2019 - Feb 2023</div></div><div class="exp-company">Broadridge Financial Solutions &middot; Newark, NJ</div><ul class="exp-bullets"><li>Designed <strong>time-series forecasting</strong> models for infrastructure capacity planning.</li><li>Built <strong>BERT-based NLP</strong> complaint system reducing manual triage by <strong>40%i.</strong></li></ul></div>
+      <div class="exp-item reveal"><div class="exp-header"><div class="exp-role">Data Scientist</div><div class="exp-date">Aug 2017 - Nov 2019</div></div><div class="exp-company">Broadridge Financial Solutions &middot; Hyderabad, India</div><ul class="exp-bullets"><li>Designed distributed ETL pipelines using <strong>Apache Spark &amp; Scala</strong>.</li><li>Achieved performance gains through <strong>JVM tuning</strong> and query optimization.</li></ul></div>
+      <div class="exp-item reveal"><div class="exp-header"><div class="exp-role">Senior Member Technical</div><div class="exp-date">Feb 2013 - Jul 2017</div></div><div class="exp-company">Broadridge Financial Solutions &middot; Hyderabad, India</div><ul class="exp-bullets"><li>Built core data processing tools with <strong>100% accuracy</strong> in high-stakes regulatory environments.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="publications">
+  <div class="max-w">
+    <div class="section-label">Research</div>
+    <h2 class="section-title">Publications &amp; Research</h2>
+    <div class="pub-grid">
+      <a href="https://medium.com/@swapyface/explanation-of-the-research-paper-deepseek-r1-incentivizing-reasoning-capability-in-llms-via-86b2fa7b9215" target="_blank" class="pub-card reveal"><div class="pub-icon">ð</div><div class="pub-title">Deep Hedging with GANs</div><div class="pub-desc">Exploring GANs to simulate equity option markets and optimize hedging strategies.</div><div class="pub-link">Read on Medium</div></a>
+      <a href="https://medium.com/@swapyface/fine-tuning-llm-large-language-models-2cdb91d8bf2d" target="_blank" class="pub-card reveal"><div class="pub-icon">ð¤</div><div class="pub-title">Fine-Tuning Large Language Models</div><div class="pub-desc">Practical guide to fine-tuning LLMs for domain-specific applications.</div><div class="pub-link">Read on Medium</div></a>
+      <a href="https://huggingface.co/Swapy17/LLM_model" target="_blank" class="pub-card reveal"><div class="pub-icon">â¡</div><div class="pub-title">LLM Fine-Tuning (PEFT / LoRA | QLoRA) </div><div class="pub-desc">Parameter-Efficient Fine-Tuning research. Model published on Hugging Face.</div><div class="pub-link">View&ôon Hugging Face</div></a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="max-w">
+    <div class="contact-wrapper">
+      <div class="section-label" style="justify-content:center">Contact</div>
+      <h2 class="section-title" style="margin-bottom:0">Let's Build Something.</h2>
+      <div class="contact-card reveal">
+        <p style="color:#94a3b8;font-size:1rem;line-height:1.8">Open to senior AI engineering and architecture roles. Based in Clifton, NJ - available for remote and hybrid opportunities across the US.</p>
+        <div class="contact-links">
+          <a href="mailto:Swapnil.e.mahure@gmail.com" class="contact-link"><span class="icon">â</span><span>Swapnil.e.mahure@gmail.com</span></a>
+          <a href="tel:5513599483" class="contact-link"><span class="icon">ð±</span><span>551-359-9483</span></a>
+          <a href="https://linkedin.com/in/swapyface" target="_blank" class="contact-link"><span class="icon">ð¼</span><span>linkedin.com/in/swapyface</span></a>
+          <a href="https://github.com/swapyface" target="_blank" class="contact-link"><span class="icon">ð</span><span>github.com/swapyface</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><p>&copy; 2025 Swapnil Mahure &middot; AI Engineer &amp; Architect &centerdot; Clifton, NJ</p></footer>
+
+<script>
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+}, { threshold: 0.1 });
+reveals.forEach(el => observer.observe(el));
+document.querySelectorAll('.skill-card').forEach((card, i) => { card.style.transitionDelay = `${i * 0.08}s`; });
+</script>
+</body>
+                                                                                                                                                                                                                                                                             </html>
