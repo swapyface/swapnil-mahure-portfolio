@@ -1,243 +1,34 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Swapnil Mahure â AI Engineer & Architect</title>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Swapnil Mahure — Applied AI Architect. Enterprise agentic AI, reliable execution systems, LLM infrastructure and reproducible engineering experiments.">
+<meta name="theme-color" content="#ededed">
+<title>Swapnil Mahure | Applied AI Architect</title>
 <style>
-  :root {
-    --bg: #070a10;
-    --surface: #0d1220;
-    --surface2: #111827;
-    --border: #1e2d45;
-    --accent: #00d4ff;
-    --accent2: #7c3aed;
-    --accent3: #10b981;
-    --text: #e2e8f0;
-    --muted: #64748b;
-    --highlight: #f0f9ff;
-  }
+:root{color-scheme:light;--bg:#ededed;--paper:#fafafa;--tile:#d6d6d6;--tile2:#e4e4e4;--ink:#111;--muted:#555;--line:#c9c9c9;--frame:#101010;--soft:#f3f3f3;--mono:'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;--sans:Inter,Arial,Helvetica,sans-serif;--radius:18px}html[data-theme=dark]{color-scheme:dark;--bg:#181818;--paper:#222;--tile:#303030;--tile2:#262626;--ink:#f5f5f5;--muted:#b8b8b8;--line:#444;--frame:#070707;--soft:#292929}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.6}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #888;outline-offset:4px}img{display:block;max-width:100%}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.14}h2{font-family:var(--mono);font-size:clamp(25px,3.1vw,37px);font-weight:500;letter-spacing:-.065em;text-transform:uppercase}h3{font-family:var(--mono);font-size:20px;letter-spacing:-.055em;font-weight:600}p{color:var(--muted)}.wrap{width:min(1260px,calc(100% - 64px));margin:auto}.skip{position:absolute;left:16px;top:-100px;z-index:10;padding:10px;background:var(--paper);color:var(--ink)}.skip:focus{top:10px}.top{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:24px 0 17px}.brand{display:flex;gap:13px;align-items:center;font-family:var(--mono);font-size:14px;font-weight:600;letter-spacing:-.05em}.monogram{display:grid;place-items:center;width:39px;height:39px;background:var(--ink);border-radius:10px;color:var(--paper);font-size:14px;letter-spacing:-.06em}.nav{display:flex;align-items:center;gap:24px;font-family:var(--mono);font-size:12px;text-transform:uppercase}.nav .contact{border:1px solid var(--line);border-radius:999px;padding:8px 13px}.theme-button{display:flex;align-items:center;gap:7px;font-family:var(--mono);font-size:12px;white-space:nowrap;cursor:pointer;padding:8px 12px;border:1px solid var(--line);background:var(--paper);border-radius:999px;color:var(--ink)}.theme-button:hover{background:var(--tile)}.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px}.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;min-width:0}.hero{margin-top:8px;background:var(--frame);border-radius:27px;padding:11px;gap:8px}.hero .card{border:0;border-radius:17px}.intro{grid-column:span 7;padding:clamp(29px,3.5vw,47px);min-height:416px;display:flex;flex-direction:column;justify-content:space-between;background:var(--tile);position:relative}.identity{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:12px;font-weight:500;text-transform:uppercase}.avatar{height:43px;width:43px;object-fit:cover;border-radius:50%;filter:grayscale(100%);border:1px solid var(--line);background:var(--tile2)}.intro h1{font-family:var(--mono);font-size:clamp(38px,5.35vw,73px);font-weight:450;letter-spacing:-.087em;line-height:1.025;margin:34px 0 20px;text-transform:uppercase}.intro h1 em{font-style:normal;display:block;color:var(--muted)}.intro p{max-width:610px;font-size:15px;line-height:1.58;color:var(--ink);opacity:.82}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}.button{font-family:var(--mono);display:inline-flex;align-items:center;gap:12px;justify-content:center;padding:10px 16px;background:var(--ink);color:var(--paper);border-radius:999px;font-size:12px;min-height:43px;text-transform:uppercase;transition:background .2s,transform .2s}.button:hover{opacity:.85;text-decoration:none;transform:translateY(-1px)}.button.secondary{background:transparent;border:1px solid var(--muted);color:var(--ink)}.hero-visual{grid-column:span 5;min-height:416px;position:relative;display:flex;flex-direction:column;background:#171717;color:#fff}.hero-visual img{flex:1;width:100%;height:315px;min-height:0;object-fit:cover;object-position:center;filter:grayscale(100%)}.hero-visual .visual-copy{padding:18px 22px;background:#222}.visual-copy strong{font-family:var(--mono);font-size:17px;font-weight:500;letter-spacing:-.045em;text-transform:uppercase}.visual-copy p{color:#ddd;font-size:12px;margin-top:4px}.fact{grid-column:span 4;padding:22px 23px;display:flex;align-items:center;gap:18px;min-height:112px;background:var(--tile2)}.fact:nth-child(4){background:#464646;color:#fff}.fact:nth-child(4) p,.fact:nth-child(4) p b{color:#eee}.fact strong{font-family:var(--mono);font-size:35px;letter-spacing:-.08em;font-weight:500;white-space:nowrap;line-height:1}.fact p{font-size:13px;line-height:1.4}.fact p b{display:block;color:var(--ink);font-family:var(--mono);font-size:12px;text-transform:uppercase;font-weight:600;margin-bottom:4px}.section{padding-top:65px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:22px;margin:0 0 19px;padding:0 2px}.section-head p{max-width:440px;text-align:right;font-size:13px}.feature{grid-column:span 12;display:grid;grid-template-columns:1.08fr 1fr;background:#252525;color:#f5f5f5;min-height:355px;border:0;padding:8px;gap:8px}.feature-body{padding:28px 32px;display:flex;flex-direction:column;justify-content:center}.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.015em;text-transform:uppercase;font-weight:500}.feature .eyebrow{color:#c7c7c7}.feature h3{font-size:clamp(26px,3.0vw,42px);text-transform:uppercase;font-weight:500;letter-spacing:-.062em;margin:14px 0;max-width:590px}.feature p{color:#ddd;max-width:560px;font-size:14px}.feature ul{padding-left:17px;margin:16px 0 0;color:#e9e9e9;font-size:13px}.feature ul li+li{margin-top:6px}.feature .scope{font-size:11px;color:#c0c0c0;margin-top:17px}.decision{border-radius:13px;background:#dedede;color:#181818;padding:24px 20px;display:flex;flex-direction:column;justify-content:center;gap:10px;min-width:0}.decision .caption{font-family:var(--mono);font-size:11px;color:#444;font-weight:500;text-transform:uppercase}.flow-top,.flow-out{background:#c8c8c8;border-radius:9px;text-align:center;padding:11px;font-family:var(--mono);font-size:12px;font-weight:600}.flow-out{background:#252525;color:white}.flow-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.flow-node{border:1px solid #c1c1c1;border-radius:9px;background:#f5f5f5;padding:12px 7px;font-size:12px;text-align:center;font-weight:600;line-height:1.3;min-height:69px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}.flow-node span{font-size:10px;font-weight:500;color:#494949}.arrow{text-align:center;color:#333;line-height:1;font-size:18px}.flow-caption{font-size:12px;color:#454545}.project{grid-column:span 4;display:flex;flex-direction:column;padding:9px;transition:box-shadow .2s,transform .2s}.project:hover{box-shadow:0 10px 28px #00000017;transform:translateY(-2px)}.project.featured{grid-column:span 6}.project-visual{position:relative;background:#bebebe;border-radius:12px;overflow:hidden;aspect-ratio:1.55/1;display:flex;align-items:center;justify-content:center}.project-visual img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:transform .3s}.project-visual:hover img{transform:scale(1.025)}.project-visual:hover{outline:2px solid var(--muted)}.project-visual .cover-label{position:absolute;bottom:10px;left:10px;padding:5px 9px;background:#000b;color:white;font-family:var(--mono);font-size:10px;border-radius:5px;text-transform:uppercase;letter-spacing:.02em}.project-body{padding:17px 13px 10px;display:flex;flex-direction:column;flex:1}.project-meta{font-family:var(--mono);font-size:11px;color:var(--muted);margin-bottom:10px;text-transform:uppercase}.project h3{font-size:21px;text-transform:uppercase;margin-bottom:9px;line-height:1.2}.project p{font-size:14px;line-height:1.52}.metric{margin-top:15px;padding:11px 0;border-top:1px solid var(--line);display:flex;align-items:center;gap:12px}.metric strong{font-family:var(--mono);color:var(--ink);font-size:clamp(19px,2.1vw,24px);font-weight:600;letter-spacing:-.075em;line-height:1.1;white-space:nowrap}.metric span{font-size:12px;color:var(--muted);line-height:1.35}.links{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:auto;padding-top:12px;font-family:var(--mono);font-size:12px;font-weight:500}.links a:after{content:' ↗';font-size:12px}.links a:hover{color:var(--muted)}.note{font-size:12px;color:var(--muted);margin-top:13px}.skills{grid-column:span 5;padding:28px;background:var(--tile)}.skills h3,.experience h3{font-size:21px;text-transform:uppercase;margin-bottom:16px}.skill-group+.skill-group{border-top:1px solid var(--line);margin-top:15px;padding-top:14px}.skill-group h4{font-family:var(--mono);margin:0 0 6px;font-size:13px;font-weight:600;text-transform:uppercase}.skill-group p{font-size:13px}.experience{grid-column:span 7;padding:28px}.job{padding:13px 0;border-top:1px solid var(--line)}.job:first-of-type{border-top:0;padding-top:0}.job-top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.job-top strong{font-family:var(--mono);font-size:15px;font-weight:600;letter-spacing:-.04em}.job-top time{font-family:var(--mono);font-size:11px;color:var(--muted);white-space:nowrap}.job-title{font-family:var(--mono);font-size:12px;color:var(--muted);font-weight:500;margin-top:4px}.job p{font-size:13px;margin-top:5px}.research{grid-column:span 4;padding:23px;display:flex;flex-direction:column;min-height:160px;background:var(--tile2)}.research h3{font-size:18px;margin:10px 0;text-transform:uppercase}.research .eyebrow{font-size:11px;color:var(--muted)}.research .read{font-family:var(--mono);font-size:12px;font-weight:500;margin-top:auto;padding-top:11px}.research:hover{box-shadow:0 6px 18px #00000012;text-decoration:none}.research:hover h3{text-decoration:underline}.footer-card{grid-column:span 12;padding:30px 34px;background:#202020;color:white;display:flex;justify-content:space-between;align-items:center;gap:24px;border:0}.footer-card h2{font-size:clamp(26px,3vw,37px)}.footer-card p{color:#ccc;font-size:13px;margin-top:6px}.footer-links{display:flex;gap:10px;flex-wrap:wrap}.footer-links a{background:#e4e4e4;color:#1a1a1a;padding:10px 15px;border-radius:999px;font-family:var(--mono);font-size:12px;white-space:nowrap}.bottom{padding:22px 0 35px;display:flex;justify-content:space-between;gap:15px;font-family:var(--mono);font-size:11px;color:var(--muted)}.bottom a{text-decoration:underline}.project.featured .project-visual{aspect-ratio:1.95/1}@media(max-width:1000px){.wrap{width:calc(100% - 42px)}.nav{gap:12px}.intro,.hero-visual{min-height:365px}.fact{padding:18px;gap:10px}.fact strong{font-size:30px}.project{grid-column:span 6}.project:last-child{grid-column:span 12}.project:last-child .project-visual{max-height:285px}.feature-body{padding:22px}.feature h3{font-size:33px}}@media(max-width:700px){.wrap{width:calc(100% - 28px)}.top{align-items:flex-start;flex-wrap:wrap;gap:12px;padding:15px 0 9px}.nav{width:100%;gap:13px;flex-wrap:wrap;font-size:11px;order:3}.nav .contact{padding:3px 9px}.theme-button{font-size:11px}.hero{margin-top:8px;padding:7px;border-radius:21px;gap:6px}.bento{gap:10px}.hero.bento{gap:6px}.intro,.hero-visual,.feature,.project,.project.featured,.project:last-child,.skills,.experience,.research{grid-column:span 12}.intro{min-height:0;padding:23px}.intro h1{font-size:clamp(37px,9.5vw,56px);margin:29px 0 14px}.intro p{font-size:14px}.hero-visual{min-height:0}.hero-visual img{height:225px;flex:none}.fact{grid-column:span 4;display:block;padding:12px 10px;min-height:106px}.fact strong{font-size:25px;display:block;margin-bottom:8px}.fact p{font-size:10px}.fact p b{font-size:10px}.section{padding-top:43px}.section-head{display:block}.section-head p{text-align:left;margin-top:8px}.feature{grid-template-columns:1fr}.feature-body{padding:22px 16px 12px}.decision{padding:18px 12px}.project-visual,.project.featured .project-visual{aspect-ratio:1.55/1}.metric{flex-wrap:wrap;gap:8px}.footer-card{padding:23px;align-items:flex-start;flex-direction:column}.bottom{flex-direction:column;gap:4px}.job-top{flex-wrap:wrap}.job-top time{white-space:normal}}@media(max-width:360px){.fact{grid-column:span 12;display:flex;min-height:64px}.fact strong{margin:0;min-width:65px}.flow-three{grid-template-columns:1fr}.actions{flex-direction:column;align-items:stretch}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-
-  html { scroll-behavior: smooth; }
-
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'DM Sans', sans-serif;
-    font-size: 16px;
-    line-height: 1.6;
-    overflow-x: hidden;
-  }
-
-  /* Grid noise texture */
-  body::before {
-    content: '';
-    position: fixed;
-    inset: 0;
-    background-image:
-      linear-gradient(rgba(0, 212, 255, 0.03) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(0, 212, 255, 0.03) 1px, transparent 1px);
-    background-size: 60px 60px;
-    pointer-events: none;
-    z-index: 0;
-  }
-
-  nav {
-    position: fixed;
-    top: 0;
-    width: 100%;
-    z-index: 100;
-    padding: 18px 5%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: rgba(7, 10, 16, 0.85);
-    backdrop-filter: blur(20px);
-    border-bottom: 1px solid var(--border);
-  }
-  .nav-logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.2rem; color: var(--accent); letter-spacing: -0.5px; }
-  .nav-links { display: flex; gap: 32px; list-style: none; }
-  .nav-links a { color: var(--muted); text-decoration: none; font-family: 'DM Mono', monospace; font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase; transition: color 0.2s; }
-  .nav-links a:hover { color: var(--accent); }
-
-  .hero { min-height: 100vh; display: flex; align-items: center; padding: 120px 5% 80px; position: relative; z-index: 1; }
-  .hero-glow { position: absolute; top: 20%; left: -10%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(0, 212, 255, 0.08) 0%, transparent 70%); pointer-events: none; }
-  .hero-glow2 { position: absolute; top: 40%; right: -5%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(124, 58, 237, 0.08) 0%, transparent 70%); pointer-events: none; }
-  .hero-inner { max-width: 1100px; margin: 0 auto; width: 100%; }
-
-  .hero-tag { display: inline-flex; align-items: center; gap: 8px; background: rgba(0, 212, 255, 0.08); border: 1px solid rgba(0, 212, 255, 0.2); border-radius: 20px; padding: 6px 16px; font-family: 'DM Mono', monospace; font-size: 0.75rem; color: var(--accent); margin-bottom: 32px; animation: fadeUp 0.6s ease both; }
-  .hero-tag::before { content: ''; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; animation: pulse 2s infinite; }
-  @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(0.8); } }
-
-  .hero h1 { font-family: 'Syne', sans-serif; font-weight: 800; font-size: clamp(3.5rem, 7vw, 6rem); line-height: 1; letter-spacing: -2px; margin-bottom: 8px; animation: fadeUp 0.6s 0.1s ease both; }
-  .hero h1 span { display: block; background: linear-gradient(135deg, var(--accent) 0%, #a78bfa 50%, var(--accent3) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-  .hero-sub { font-family: 'Syne', sans-serif; font-size: clamp(1rem, 2vw, 1.3rem); color: var(--muted); margin-bottom: 40px; font-weight: 400; animation: fadeUp 0.6s 0.2s ease both; }
-  .hero-desc { max-width: 620px; color: #94a3b8; line-height: 1.8; margin-bottom: 48px; animation: fadeUp 0.6s 0.3s ease both; font-size: 1.05rem; }
-  .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; animation: fadeUp 0.6s 0.4s ease both; }
-  .btn-primary { background: var(--accent); color: var(--bg); padding: 14px 32px; border-radius: 6px; font-weight: 600; text-decoration: none; font-size: 0.95rem; transition: all 0.2s; }
-  .btn-primary:hover { background: #33dcff; transform: translateY(-2px); }
-  .btn-secondary { background: transparent; color: var(--text); padding: 14px 32px; border-radius: 6px; font-weight: 500; text-decoration: none; font-size: 0.95rem; border: 1px solid var(--border); transition: all 0.2s; }
-  .hero-stats { margin-top: 72px; display: flex; gap: 48px; flex-wrap: wrap; animation: fadeUp 0.6s 0.5s ease both; padding-top: 48px; border-top: 1px solid var(--border); }
-  .stat-num { font-family: 'Syne', sans-serif; font-size: 2.2rem; font-weight: 800; color: var(--accent); line-height: 1; }
-  .stat-label { font-size: 0.8rem; color: var(--muted); margin-top: 4px; font-family: 'DM Mono', monospace; text-transform: uppercase; }
-  @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
-
-  section { padding: 100px 5%; position: relative; z-index: 1; }
-  .section-label { font-family: 'DM Mono', monospace; font-size: 0.72rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.15em; margin-bottom: 12px; display: flex; align-items: center; gap: 10px; }
-  .section-label::after { content: ''; height: 1px; width: 40px; background: var(--accent); opacity: 0.4; }
-  .section-title { font-family: 'Syne', sans-serif; font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 800; letter-spacing: -1px; margin-bottom: 60px; line-height: 1.1; }
-  .max-w { max-width: 1100px; margin: 0 auto; }
-
-  #skills { background: var(--surface); }
-  .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
-  .skill-card { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 28px; transition: all 0.3s; position: relative; overflow: hidden; }
-  .skill-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--accent), var(--accent2)); opacity: 0; transition: opacity 0.3s; }
-  .skill-card:hover { border-color: rgba(0, 212, 255, 0.3); transform: translateY(-3px); }
-  .skill-card:hover::before { opacity: 1; }
-  .skill-category { font-family: 'DM Mono', monospace; font-size: 0.7rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 12px; }
-  .skill-title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.05rem; margin-bottom: 14px; color: var(--highlight); }
-  .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
-  .tag { background: rgba(255,255,255,0.05); border: 1px solid var(--border); border-radius: 4px; padding: 3px 10px; font-size: 0.75rem; color: #94a3b8; font-family: 'DM Mono', monospace; }
-
-  .timeline { position: relative; padding-left: 32px; }
-  .timeline::before { content: ''; position: absolute; left: 0; top: 8px; bottom: 0; width: 1px; background: linear-gradient(to bottom, var(--accent), var(--accent2), transparent); }
-  .exp-item { position: relative; margin-bottom: 52px; }
-  .exp-item::before { content: ''; position: absolute; left: -36px; top: 8px; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
-  .exp-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
-  .exp-role { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.2rem; color: var(--highlight); }
-  .exp-date { font-family: 'DM Mono', monospace; font-size: 0.75rem; color: var(--muted); background: var(--surface); border: 1px solid var(--border); padding: 4px 12px; border-radius: 20px; }
-  .exp-company { font-size: 0.9rem; color: var(--accent3); margin-bottom: 16px; font-weight: 500; }
-  .exp-bullets { list-style: none; display: flex; flex-direction: column; gap: 10px; }
-  .exp-bullets li { display: flex; gap: 12px; color: #94a3b8; font-size: 0.93rem; line-height: 1.7; }
-  .exp-bullets li::before { content: '\Û8¶¨'; color: var(--accent); flex-shrink: 0; }
-  .exp-bullets strong { color: var(--text); }
-
-  #publications { background: var(--surface); }
-  .pub-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
-  .pub-card { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 28px; transition: all 0.3s; text-decoration: none; display: block; }
-  .pub-card:hover { border-color: rgba(124, 58, 237, 0.4); transform: translateY(-4px); }
-  .pub-icon { font-size: 1.5rem; margin-bottom: 16px; }
-  .pub-title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.05rem; color: var(--highlight); margin-bottom: 10px; }
-  .pub-desc { font-size: 0.88rem; color: #64748b; line-height: 1.6; margin-bottom: 18px; }
-  .pub-link { font-family: 'DM Mono', monospace; font-size: 0.73rem; color: var(--accent2); text-transform: uppercase; display: flex; align-items: center; gap: 6px; }
-  .pub-link::after { content: 'â'; transition: transform 0.2s; }
-
-  #contact { text-align: center; }
-  .contact-wrapper { max-width: 600px; margin: 0 auto; }
-  .contact-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 52px 40px; position: relative; overflow: hidden; margin-top: 20px; }
-  .contact-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 16px; margin-top: 36px; }
-  .contact-link { display: flex; align-items: center; gap: 10px; padding: 12px 24px; border: 1px solid var(--border); border-radius: 8px; text-decoration: none; color: var(--text); font-size: 0.9rem; transition: all 0.2s;
-    background: var(--bg); }
-  .contact-link:hover { border-color: var(--accent); color: var(--accent); }
-  footer { text-align: center; padding: 32px 5%; border-top: 1px solid var(--border); font-family: 'DM Mono', monospace; font-size: 0.75rem; color: var(--muted); }
-  .reveal { opacity: 0; transform: translateY(30px); transition: all 0.7s ease; }
-  .reveal.visible { opacity: 1; transform: translateY(0); }
-  @media (max-width: 768px) { .nav-links { display: none; } .hero { padding: 100px 5% 60px; } }
 </style>
 </head>
 <body>
-<nav>
-  <div class="nav-logo">SM_</div>
-  <ul class="nav-links">
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#publications">Research</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
-
-<section class="hero">
-  <div class="hero-glow"></div>
-  <div class="hero-glow2"></div>
-  <div class="hero-inner">
-    <div class="hero-tag">Available for Senior / Lead AI Engineer roles</div>
-    <h1>Swapnil<span>Mahure</span></h1>
-    <p class="hero-sub">Lead AI Engineer &nbsp;&centerdot;&nbsp; AI Architect &nbsp;&centerdot;&nbsp; 12+ Years Experience</p>
-    <p class="hero-desc">Senior AI Engineer and Architect specializing in enterprise-grade Generative AI systems, Agentic AI workflows, and large-scale MLOps. Deep expertise in LLM fine-tuning, RAG, and multi-agent orchestration - bridging research and production-grade AI architecture in regulated financial environments.</p>
-    <div class="hero-actions">
-      <a href="#contact" class="btn-primary">Get in Touch</a>
-      <a href="#experience" class="btn-secondary">View Experience</a>
-    </div>
-    <div class="hero-stats">
-      <div class="stat-item"><div class="stat-num">12+</div><div class="stat-label">Years Experience</div></div>
-      <div class="stat-item"><div class="stat-num">5+</div><div class="stat-label">Companies</div></div>
-      <div class="stat-item"><div class="stat-num">3</div><div class="stat-label">Publications</div></div>
-      <div class="stat-item"><div class="stat-num">&infin; </div><div class="stat-label">LLM Tokens Wrangled</div></div>
-    </div>
-  </div>
-</section>
-
-<section id="skills">
-  <div class="max-w">
-    <div class="section-label">Technical Stack</div>
-    <h2 class="section-title">Core Competencies</h2>
-    <div class="skills-grid">
-      <div class="skill-card reveal"><div class="skill-category">01 / AI</div><div class="skill-title">Generative AI &amp; LLMs</div><div class="skill-tags"><span class="tag">GPT-4o</span><span class="tag">Claude</span><span class="tag">Llama 3</span><span class="tag">Mistral</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">Prompt Engineering</span><span class="tag">PEFT</span><span class="tag">LoRA</span><span class="tag">QLoRA</span><span class="tag">Fine-Tuning</span><span class="tag">RLHF</span></div></div>
-      <div class="skill-card reveal"><div class="skill-category">02 / Retrieval</div><div class="skill-title">RAG &amp; Information Retrieval</div><div class="skill-tags"><span class="tag">RAG</span><span class="tag">Pinecone</span><span class="tag">MongoDB Atlas</span><span class="tag">Hybrid Search</span><span class="tag">BM25</span><span class="tag">Reranking</span><span class="tag">Semantic Search</span><span class="tag">Knowledge Graphs</span><span class="tag">Embeddings</span></div></div>
-      <div class="skill-card reveal"><div class="skill-category">03 / Evaluation</div><div class="skill-title">AI Evaluation &amp; Safety</div><div class="skill-tags"><span class="tag">Ragas</span><span class="tag">TruLens</span><span class="tag">Hallucination Mitigation</span><span class="tag">Model-as-a-Judge</span><span class="tag">ROUGE</span><span class="tag">BLEU</span><span class="tag">Faithfulness</span><span class="tag">A/B Testing</span></div></div>
-      <div class="skill-card reveal"><div class="skill-category">04 / ML</div><div class="skill-title">ML Frameworks</div><div class="skill-tags"><span class="tag">PyTorch</span><span class="tag">TensorFlow</span><span class="tag">Hugging Face</span><span class="tag">BERT</span><span class="tag">RoBERTa</span><span class="tag">NER</span><span class="tag">scikit-learn</span><span class="tag">XGBoost</span></div></div>
-      <div class="skill-card reveal"><div class="skill-category">05 / Cloud</div><div class="skill-title">Cloud &amp; MLOps</div><div class="skill-tags"><span class="tag">Azure AI Studio</span><span class="tag">AWS SageMaker</span><span class="tag">AWS Bedrock</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">FastAPI</span><span class="tag">CI/CD </span><span class="tag">REST APIs</span></div></div>
-      <div class="skill-card reveal"><div class="skill-category">06 / Data</div><div class="skill-title">Data Engineering</div><div class="skill-tags"><span class="tag">Apache Spark</span><span class="tag">Scala</span><span class="tag">SQL</span><span class="tag">Kafka</span><span class="tag">ETL Pipelines</span><span class="tag">Real-Time Processing</span><span class="tag">Python</span><span class="tag">JavaScript</span></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="experience">
-  <div class="max-w">
-    <div class="section-label">Career</div>
-    <h2 class="section-title">Professional Experience</h2>
-    <div class="timeline">
-      <div class="exp-item reveal"><div class="exp-header"><div class="exp-role">Lead AI Engineer</div><div class="exp-date">Aug 2024 - Present</div></div><div class="exp-company">Bank of America (via Dexian) &middot; New York, NY</div><ul class="exp-bullets"><li>Architected a production <strong>multi-agent AI system</strong> using LangGraph & MCP servers as an autonomous Research Assistant for FICC traders.</li><li>Engineered a <strong>hallucination mitigation</strong> and fact-verification layer for regulated financial workflows.</li><li>Built <strong>Model-as-a-Judge</strong> evaluation framework (Ragas + TruLens) benchmarking Faithfulness and Context Relevance.</li><li>Orchestrated secure deployment on <strong>Kubernetes</strong>, adhering to banking security standards.</li><li>Developed ML models for <strong>anomaly detection</strong> in credit bond data.</li></ul></div>
-      <div class="exp-item reveal"><div class="exp-header"><div class="exp-role">Senior Machine Learning Engineer</div><div class="exp-date">Feb 2023 - Jun 2024</div></div><div class="exp-company">Cira Tek &middot; Jersey City, NJ</div><ul class="exp-bullets"><li>Architected end-to-end <strong>RAG systems</strong> integrating Pinecone & MongoDB with financial datasets.</li><li>Developed <strong>FastAPI services</strong> for LLM evaluation and document ingestion.</li><li>Built NLP pipeline reducing manual tagging by <strong>30%</strong>.</li><li>Deployed ML models on <strong>AWS</strong> (EC2, Lambda, SageMaker).</li></ul></div>
-      <div class="exp-item reveal"><div class="exp-header"><div class="exp-role">Product Data Scientist</div><div class="exp-date">Dec 2019 - Feb 2023</div></div><div class="exp-company">Broadridge Financial Solutions &middot; Newark, NJ</div><ul class="exp-bullets"><li>Designed <strong>time-series forecasting</strong> models for infrastructure capacity planning.</li><li>Built <strong>BERT-based NLP</strong> complaint system reducing manual triage by <strong>40%i.</strong></li></ul></div>
-      <div class="exp-item reveal"><div class="exp-header"><div class="exp-role">Data Scientist</div><div class="exp-date">Aug 2017 - Nov 2019</div></div><div class="exp-company">Broadridge Financial Solutions &middot; Hyderabad, India</div><ul class="exp-bullets"><li>Designed distributed ETL pipelines using <strong>Apache Spark &amp; Scala</strong>.</li><li>Achieved performance gains through <strong>JVM tuning</strong> and query optimization.</li></ul></div>
-      <div class="exp-item reveal"><div class="exp-header"><div class="exp-role">Senior Member Technical</div><div class="exp-date">Feb 2013 - Jul 2017</div></div><div class="exp-company">Broadridge Financial Solutions &middot; Hyderabad, India</div><ul class="exp-bullets"><li>Built core data processing tools with <strong>100% accuracy</strong> in high-stakes regulatory environments.</li></ul></div>
-    </div>
-  </div>
-</section>
-
-<section id="publications">
-  <div class="max-w">
-    <div class="section-label">Research</div>
-    <h2 class="section-title">Publications &amp; Research</h2>
-    <div class="pub-grid">
-      <a href="https://medium.com/@swapyface/explanation-of-the-research-paper-deepseek-r1-incentivizing-reasoning-capability-in-llms-via-86b2fa7b9215" target="_blank" class="pub-card reveal"><div class="pub-icon">ð</div><div class="pub-title">Deep Hedging with GANs</div><div class="pub-desc">Exploring GANs to simulate equity option markets and optimize hedging strategies.</div><div class="pub-link">Read on Medium</div></a>
-      <a href="https://medium.com/@swapyface/fine-tuning-llm-large-language-models-2cdb91d8bf2d" target="_blank" class="pub-card reveal"><div class="pub-icon">ð¤</div><div class="pub-title">Fine-Tuning Large Language Models</div><div class="pub-desc">Practical guide to fine-tuning LLMs for domain-specific applications.</div><div class="pub-link">Read on Medium</div></a>
-      <a href="https://huggingface.co/Swapy17/LLM_model" target="_blank" class="pub-card reveal"><div class="pub-icon">â¡</div><div class="pub-title">LLM Fine-Tuning (PEFT / LoRA | QLoRA) </div><div class="pub-desc">Parameter-Efficient Fine-Tuning research. Model published on Hugging Face.</div><div class="pub-link">View&ôon Hugging Face</div></a>
-    </div>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="max-w">
-    <div class="contact-wrapper">
-      <div class="section-label" style="justify-content:center">Contact</div>
-      <h2 class="section-title" style="margin-bottom:0">Let's Build Something.</h2>
-      <div class="contact-card reveal">
-        <p style="color:#94a3b8;font-size:1rem;line-height:1.8">Open to senior AI engineering and architecture roles. Based in Clifton, NJ - available for remote and hybrid opportunities across the US.</p>
-        <div class="contact-links">
-          <a href="mailto:Swapnil.e.mahure@gmail.com" class="contact-link"><span class="icon">â</span><span>Swapnil.e.mahure@gmail.com</span></a>
-          <a href="tel:5513599483" class="contact-link"><span class="icon">ð±</span><span>551-359-9483</span></a>
-          <a href="https://linkedin.com/in/swapyface" target="_blank" class="contact-link"><span class="icon">ð¼</span><span>linkedin.com/in/swapyface</span></a>
-          <a href="https://github.com/swapyface" target="_blank" class="contact-link"><span class="icon">ð</span><span>github.com/swapyface</span></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer><p>&copy; 2025 Swapnil Mahure &middot; AI Engineer &amp; Architect &centerdot; Clifton, NJ</p></footer>
-
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top"><a class="brand" href="#main"><span class="monogram" aria-hidden="true">SM</span> Swapnil Mahure</a><nav class="nav" aria-label="Main navigation"><a href="#enterprise">Enterprise</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#research">Research</a><a class="contact" href="#contact">Contact</a></nav><button type="button" class="theme-button" id="theme-toggle" aria-pressed="false"><span aria-hidden="true">◐</span> <span id="theme-label">Dark mode</span></button></header>
+<main class="wrap" id="main">
+<section class="hero bento" aria-label="Introduction"><article class="card intro"><div><div class="identity"><img class="avatar" src="https://avatars.githubusercontent.com/u/49115210?v=4" alt="Swapnil Mahure" width="44" height="44"> <span>Applied AI Architect · IBM</span></div><h1>Building AI systems<br><em>for reliability.</em></h1><p>I design enterprise agentic systems and study the infrastructure behind them — from model training and alignment to inference, orchestration, evaluation and reliability.</p></div><div class="actions"><a class="button" href="#projects">Explore my work <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://github.com/swapyface">GitHub <span aria-hidden="true">↗</span></a></div></article><article class="card hero-visual"><img src="assets/ai-workspace.jpg" alt="Illustrative monochrome photograph of an enterprise AI workspace" width="512" height="512"><div class="visual-copy"><strong>From models to dependable systems</strong><p>Enterprise architecture · AI systems engineering</p></div></article><article class="card fact"><strong>5</strong><p><b>Open-source projects</b>Versioned AI engineering repositories</p></article><article class="card fact"><strong>12+</strong><p><b>Years in software</b>Machine learning, data and AI architecture</p></article><article class="card fact"><strong>9</strong><p><b>Team members</b>Current IBM project team</p></article></section>
+<section class="section" id="enterprise"><div class="section-head"><h2>Enterprise work</h2><p>Applied AI architecture in regulated business environments.</p></div><div class="bento"><article class="card feature"><div class="feature-body"><div class="eyebrow">IBM · Applied AI Architecture</div><h3>Agentic recruitment intelligence platform</h3><p>Architecting a recruiting intelligence layer for an insurance enterprise, working with a nine-person team to support recruiter decisions through a combination of business rules, AI insights and human judgment.</p><ul><li>Decompose complex recruiting questions into decision products and smaller sub-decisions.</li><li>Design orchestration, tool integration, contextual memory and reusable decision components.</li><li>Keep human judgment, traceability and evaluation in the decision workflow.</li></ul><p class="scope">An anonymized architecture summary. No client data, proprietary implementation, screenshots or outcome claims are shown.</p></div><div class="decision" aria-label="Conceptual IBM project decision flow"><div class="caption">Conceptual decision architecture</div><div class="flow-top">Recruiting business question</div><div class="arrow" aria-hidden="true">↓</div><div class="flow-top">Decision product · sub-decision orchestration</div><div class="arrow" aria-hidden="true">↓</div><div class="flow-three"><div class="flow-node">Business rules<span>Deterministic checks</span></div><div class="flow-node">AI insight<span>Evidence and context</span></div><div class="flow-node">Human judgment<span>Recruiter review</span></div></div><div class="arrow" aria-hidden="true">↓</div><div class="flow-out">Decision support for recruiter review</div><div class="flow-caption">Design focus: context, governance, evaluation and feedback. Human reviewers retain responsibility for consequential decisions.</div></div></article></div></section>
+<section class="section" id="projects"><div class="section-head"><h2>Open-source engineering</h2><p>Five independent reference implementations across the AI systems lifecycle. Every project links to source, architecture and release.</p></div><div class="bento">
+<article class="card project featured"><a class="project-visual" href="https://github.com/swapyface/agent-execution-runtime/blob/main/docs/architecture.svg" aria-label="View Agent Execution Runtime architecture"><img loading="lazy" src="assets/agent-execution-runtime.jpg" alt="Illustrative rack-mounted compute hardware for agent infrastructure" width="512" height="512"><span class="cover-label">Architecture ↗</span></a><div class="project-body"><div class="project-meta">Agent infrastructure · v1.0.0</div><h3>Agent Execution Runtime</h3><p>Durable workflows, DAG orchestration, checkpoint recovery, MCP tools, policy and approval boundaries, tracing and authenticated local serving.</p><div class="metric"><strong>40 / 0</strong><span>subprocess crash cases / observed duplicate effects in a controlled recovery benchmark</span></div><div class="links"><a href="https://github.com/swapyface/agent-execution-runtime">Repository</a><a href="https://github.com/swapyface/agent-execution-runtime/releases/tag/v1.0.0">Release</a><a href="https://github.com/swapyface/agent-execution-runtime/blob/main/docs/architecture.md">Design</a></div></div></article>
+<article class="card project featured"><a class="project-visual" href="https://github.com/swapyface/agent-reliability/blob/main/docs/architecture.svg" aria-label="View Agent Reliability architecture"><img loading="lazy" src="assets/agent-reliability.jpg" alt="Illustrative electronics testing laboratory for reliability engineering" width="512" height="512"><span class="cover-label">Architecture ↗</span></a><div class="project-body"><div class="project-meta">Evaluation &amp; safety · v1.1.0</div><h3>Agent Evaluation &amp; Reliability</h3><p>Stateful agent evaluation, fault injection, bounded recovery, independent policy enforcement and regression testing.</p><div class="metric"><strong>50.94% → 92.45%</strong><span>synthetic scripted-policy task completion with bounded recovery</span></div><div class="links"><a href="https://github.com/swapyface/agent-reliability">Repository</a><a href="https://github.com/swapyface/agent-reliability/releases/tag/v1.1.0">Release</a><a href="https://github.com/swapyface/agent-reliability/blob/main/docs/architecture.md">Design</a></div></div></article>
+<article class="card project"><a class="project-visual" href="https://github.com/swapyface/llm-inference-engine/blob/main/docs/architecture.svg" aria-label="View LLM Inference Engine architecture"><img loading="lazy" src="assets/llm-inference-engine.jpg" alt="Illustrative processor and heat sink for inference performance" width="512" height="512"><span class="cover-label">Architecture ↗</span></a><div class="project-body"><div class="project-meta">Model serving · v1.0.0</div><h3>LLM Inference Engine</h3><p>Decoder internals, paged KV cache, continuous batching, latency and throughput benchmarking, streaming APIs.</p><div class="metric"><strong>8.39×</strong><span>median KV-cache speedup in a controlled CPU experiment</span></div><div class="links"><a href="https://github.com/swapyface/llm-inference-engine">Repository</a><a href="https://github.com/swapyface/llm-inference-engine/releases/tag/v1.0.0">Release</a><a href="https://github.com/swapyface/llm-inference-engine/blob/main/docs/architecture.md">Design</a></div></div></article>
+<article class="card project"><a class="project-visual" href="https://github.com/swapyface/distributed-llm-training/blob/main/docs/architecture.svg" aria-label="View Distributed LLM Training architecture"><img loading="lazy" src="assets/distributed-llm-training.jpg" alt="Illustrative data center racks for distributed training" width="512" height="512"><span class="cover-label">Architecture ↗</span></a><div class="project-body"><div class="project-meta">Training systems · v1.0.0</div><h3>Distributed LLM Training</h3><p>PyTorch experiments in data, full-shard and tensor parallelism, mixed precision and checkpoint recovery.</p><div class="metric"><strong>50%</strong><span>persistent tensor payload reduction with a CPU throughput trade-off</span></div><div class="links"><a href="https://github.com/swapyface/distributed-llm-training">Repository</a><a href="https://github.com/swapyface/distributed-llm-training/releases/tag/v1.0.0">Release</a><a href="https://github.com/swapyface/distributed-llm-training/blob/main/docs/architecture.md">Design</a></div></div></article>
+<article class="card project"><a class="project-visual" href="https://github.com/swapyface/llm-post-training-alignment/blob/main/docs/architecture.svg" aria-label="View LLM Post-Training architecture"><img loading="lazy" src="assets/llm-post-training-alignment.jpg" alt="Illustrative silicon wafer for post-training research" width="512" height="512"><span class="cover-label">Architecture ↗</span></a><div class="project-body"><div class="project-meta">Alignment research · v1.0.0</div><h3>LLM Post-Training &amp; Alignment</h3><p>CPU implementations of SFT, LoRA, reward modeling, DPO, PPO and GRPO, with independent policy evaluation.</p><div class="metric"><strong>7.60 → 2.72</strong><span>synthetic SFT NLL; strict exact-match accuracy remained zero</span></div><div class="links"><a href="https://github.com/swapyface/llm-post-training-alignment">Repository</a><a href="https://github.com/swapyface/llm-post-training-alignment/releases/tag/v1.0.0">Release</a><a href="https://github.com/swapyface/llm-post-training-alignment/blob/main/docs/architecture.md">Design</a></div></div></article>
+</div><p class="note">Measurements are from separate controlled or synthetic experiments, not enterprise production outcomes. The repositories document reproducibility, workload limits and architectural trade-offs. Cover photographs are illustrative; select Architecture for actual system diagrams. <a href="https://github.com/swapyface#ai-systems-engineering-portfolio"><u>View the conceptual portfolio architecture ↗</u></a></p></section>
+<section class="section" id="experience"><div class="section-head"><h2>Experience &amp; expertise</h2></div><div class="bento"><article class="card experience"><h3>Career</h3><div class="job"><div class="job-top"><strong>IBM</strong><time>2026 – Present</time></div><div class="job-title">Applied AI Architect</div><p>Agentic recruitment intelligence architecture, enterprise AI design and decision support.</p></div><div class="job"><div class="job-top"><strong>Bank of America (via Dexian)</strong><time>2024 – 2026</time></div><div class="job-title">Lead AI Engineer</div><p>Multi-agent research workflows, MCP integrations, evaluation, hallucination mitigation and secure deployment in financial services.</p></div><div class="job"><div class="job-top"><strong>Cira Tek</strong><time>2023 – 2024</time></div><div class="job-title">Senior Machine Learning Engineer</div><p>RAG and NLP workflows, document ingestion, evaluation APIs and AWS deployment.</p></div><div class="job"><div class="job-top"><strong>Broadridge Financial Solutions</strong><time>2013 – 2023</time></div><div class="job-title">Senior Member Technical · Data Scientist · Product Data Scientist</div><p>Financial data systems, NLP, time-series forecasting, distributed processing and query optimization.</p></div></article><article class="card skills"><h3>Technical focus</h3><div class="skill-group"><h4>Agentic AI &amp; LLM systems</h4><p>LangGraph, LangChain, MCP, RAG, context and memory architecture, evaluation, guardrails</p></div><div class="skill-group"><h4>Model engineering</h4><p>PyTorch, TensorFlow, Hugging Face, fine-tuning, LoRA, reinforcement learning, inference optimization</p></div><div class="skill-group"><h4>ML &amp; data engineering</h4><p>Python, Scala, SQL, Spark, scikit-learn, NLP, forecasting, embeddings, vector retrieval</p></div><div class="skill-group"><h4>Cloud &amp; deployment</h4><p>AWS, Azure, Docker, Kubernetes, FastAPI, CI/CD, MLOps</p></div></article></div></section>
+<section class="section" id="research"><div class="section-head"><h2>Research &amp; writing</h2></div><div class="bento"><a class="card research" href="https://medium.com/@swapyface/explanation-of-the-research-paper-deepseek-r1-incentivizing-reasoning-capability-in-llms-via-86b2fa7b9215"><div class="eyebrow">Medium · Paper explanation</div><h3>DeepSeek-R1 and reinforcement learning</h3><span class="read">Read article ↗</span></a><a class="card research" href="https://medium.com/@swapyface/fine-tuning-llm-large-language-models-2cdb91d8bf2d"><div class="eyebrow">Medium · Model engineering</div><h3>Fine-tuning large language models</h3><span class="read">Read article ↗</span></a><a class="card research" href="https://huggingface.co/Swapy17/LLM_model"><div class="eyebrow">Hugging Face · Model artifact</div><h3>Parameter-efficient LLM fine-tuning</h3><span class="read">View model ↗</span></a></div></section>
+<section class="section" id="contact"><div class="bento"><article class="card footer-card"><div><h2>Let’s connect.</h2><p>AI systems engineering, research and enterprise architecture.</p></div><div class="footer-links"><a href="mailto:Swapnil.e.mahure@gmail.com">Email ↗</a><a href="https://linkedin.com/in/swapyface">LinkedIn ↗</a><a href="https://github.com/swapyface">GitHub ↗</a></div></article></div></section>
+</main><footer class="wrap bottom"><span>© Swapnil Mahure · Applied AI Architect</span><a href="#main">Back to top ↑</a></footer>
 <script>
-const reveals = document.querySelectorAll('.reveal');
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
-}, { threshold: 0.1 });
-reveals.forEach(el => observer.observe(el));
-document.querySelectorAll('.skill-card').forEach((card, i) => { card.style.transitionDelay = `${i * 0.08}s`; });
+(function(){const root=document.documentElement,button=document.getElementById('theme-toggle'),label=document.getElementById('theme-label');let saved=null;try{saved=localStorage.getItem('portfolio-theme')}catch(e){}function apply(mode){root.dataset.theme=mode;button.setAttribute('aria-pressed',String(mode==='dark'));label.textContent=mode==='dark'?'Light mode':'Dark mode';document.querySelector('meta[name="theme-color"]').content=mode==='dark'?'#181818':'#ededed'}apply(saved==='dark'?'dark':'light');button.addEventListener('click',()=>{const mode=root.dataset.theme==='dark'?'light':'dark';apply(mode);try{localStorage.setItem('portfolio-theme',mode)}catch(e){}})})();
 </script>
-</body>
-                                                                                                                                                                                                                                                                             </html>
+</body></html>
